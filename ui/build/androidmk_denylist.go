@@ -72,6 +72,7 @@ func blockAndroidMks(ctx Context, androidMks []string) {
 
 // The Android.mk files in these directories are for NDK build system.
 var external_ndk_androidmks []string = []string{
+        "system/qcom/softap/sdk/",
 	"external/fmtlib/",
 	"external/google-breakpad/",
 	"external/googletest/",
